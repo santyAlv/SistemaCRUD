@@ -1,0 +1,11 @@
+C:\Users\santi\source\repos\Sistema_CRUD\Sistema_CRUD\bin\Debug\Sistema_CRUD.exe.config
+C:\Users\santi\source\repos\Sistema_CRUD\Sistema_CRUD\bin\Debug\Sistema_CRUD.exe
+C:\Users\santi\source\repos\Sistema_CRUD\Sistema_CRUD\bin\Debug\Sistema_CRUD.pdb
+C:\Users\santi\source\repos\Sistema_CRUD\Sistema_CRUD\obj\Debug\Sistema_CRUD.csproj.AssemblyReference.cache
+C:\Users\santi\source\repos\Sistema_CRUD\Sistema_CRUD\obj\Debug\Sistema_CRUD.Properties.Resources.resources
+C:\Users\santi\source\repos\Sistema_CRUD\Sistema_CRUD\obj\Debug\Sistema_CRUD.csproj.GenerateResource.cache
+C:\Users\santi\source\repos\Sistema_CRUD\Sistema_CRUD\obj\Debug\Sistema_CRUD.csproj.CoreCompileInputs.cache
+C:\Users\santi\source\repos\Sistema_CRUD\Sistema_CRUD\obj\Debug\Sistema_CRUD.exe
+C:\Users\santi\source\repos\Sistema_CRUD\Sistema_CRUD\obj\Debug\Sistema_CRUD.pdb
+C:\Users\santi\source\repos\Sistema_CRUD\Sistema_CRUD\obj\Debug\Sistema_CRUD.exe.config
+C:\Users\santi\source\repos\Sistema_CRUD\Sistema_CRUD\obj\Debug\Sistema_CRUD.FrmProductos.resources
